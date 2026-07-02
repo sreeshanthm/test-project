@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admission — Prince College of Engineering</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+      <span class="brand-text"><strong>Prince College</strong><span>of Engineering</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="admission.html">Admission</a>
+      <a href="image.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Admissions</span>
+    <h1>Apply and start your future with us.</h1>
+    <p>Complete the registration form below. Our admissions office will contact you within three working days.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="form-shell reveal">
+      <div class="form-side">
+        <h3>Why apply here</h3>
+        <p>A focused, three-programme college with small batches and close faculty mentoring.</p>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 12 9 17 20 6"/></svg>
+            Three specialised engineering programmes
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 12 9 17 20 6"/></svg>
+            92% average placement rate
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 12 9 17 20 6"/></svg>
+            Library, campus WiFi and affordable canteen
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 12 9 17 20 6"/></svg>
+            Rolling admissions, limited seats per batch
+          </li>
+        </ul>
+      </div>
+
+      <div class="form-main">
+        <div class="success-panel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg>
+          <div>Application received. Our admissions team will reach out to you shortly.</div>
+        </div>
+
+        <form data-validate novalidate>
+          <div class="field">
+            <label for="name">Student Name <span class="req">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name">
+            <div class="error-msg"></div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com">
+              <div class="error-msg"></div>
+            </div>
+            <div class="field">
+              <label for="number">Phone Number <span class="req">*</span></label>
+              <input type="tel" id="number" name="number" placeholder="10-digit number">
+              <div class="error-msg"></div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Gender <span class="req">*</span></label>
+            <div class="radio-group">
+              <label><input type="radio" name="gender" value="Male"> Male</label>
+              <label><input type="radio" name="gender" value="Female"> Female</label>
+              <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+            <div class="error-msg"></div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="depart">Preferred Department <span class="req">*</span></label>
+              <input type="text" id="depart" name="depart" placeholder="e.g. AI & DS">
+              <div class="error-msg"></div>
+            </div>
+            <div class="field">
+              <label for="course">Course</label>
+              <select id="course" name="course">
+                <option>B.Tech. AI &amp; DS</option>
+                <option>B.E. CSE</option>
+                <option>B.E. CSE (Cyber Security)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="dob">Date of Birth <span class="req">*</span></label>
+              <input type="date" id="dob" name="dob">
+              <div class="error-msg"></div>
+            </div>
+            <div class="field">
+              <div class="checkbox-row" style="margin-top:34px;">
+                <input type="checkbox" id="hostel" name="hostel">
+                <label for="hostel">I require hostel accommodation</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="address">Address <span class="req">*</span></label>
+            <textarea id="address" name="address" placeholder="Your permanent address"></textarea>
+            <div class="error-msg"></div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-solid">Submit Application</button>
+            <button type="reset" class="btn-ghost">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Prince College of Engineering</h4>
+        <p>Preparing engineers in AI &amp; Data Science, Computer Science, and Cyber Security.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="image.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>admissions@princecollege.edu</li>
+          <li>+91 00000 00000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Prince College of Engineering.</span>
+      <span>All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
